@@ -1,26 +1,26 @@
 package com.dudu.helpdesk.domain.enums;
 
 public enum Prioridade {
-	
+
 	BAIXA(0, "BAIXA"), MEDIA(1, "MEDIA"), ALTA(2, "ALTA");
 	
 	private Integer codigo;
-	private String descricaço;
+	private String descricao;
 	
-	private Prioridade(Integer codigo, String descricaço) {
+	private Prioridade(Integer codigo, String descricao) {
 		this.codigo = codigo;
-		this.descricaço = descricaço;
+		this.descricao = descricao;
 	}
 
 	public Integer getCodigo() {
 		return codigo;
 	}
 
-	public String getDescricaço() {
-		return descricaço;
+	public String getDescricao() {
+		return descricao;
 	}
 	
-	public static Prioridade toEnum(Integer cod) { 
+	public static Prioridade toEnum(Integer cod) {
 		if(cod == null) {
 			return null;
 		}
@@ -32,7 +32,5 @@ public enum Prioridade {
 		}
 		
 		throw new IllegalArgumentException("Prioridade inválida");
-		
 	}
-	
 }

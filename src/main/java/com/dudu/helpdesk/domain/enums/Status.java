@@ -1,26 +1,26 @@
 package com.dudu.helpdesk.domain.enums;
 
 public enum Status {
-	
+
 	ABERTO(0, "ABERTO"), ANDAMENTO(1, "ANDAMENTO"), ENCERRADO(2, "ENCERRADO");
 	
 	private Integer codigo;
-	private String descricaço;
+	private String descricao;
 	
-	private Status(Integer codigo, String descricaço) {
+	private Status(Integer codigo, String descricao) {
 		this.codigo = codigo;
-		this.descricaço = descricaço;
+		this.descricao = descricao;
 	}
 
 	public Integer getCodigo() {
 		return codigo;
 	}
 
-	public String getDescricaço() {
-		return descricaço;
+	public String getDescricao() {
+		return descricao;
 	}
 	
-	public static Status toEnum(Integer cod) { 
+	public static Status toEnum(Integer cod) {
 		if(cod == null) {
 			return null;
 		}
@@ -32,7 +32,5 @@ public enum Status {
 		}
 		
 		throw new IllegalArgumentException("Status inválido");
-		
 	}
-	
 }
