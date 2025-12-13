@@ -7,6 +7,7 @@ import org.springframework.stereotype.Service;
 
 import com.dudu.helpdesk.domain.Tecnico;
 import com.dudu.helpdesk.repositories.TecnicoRepository;
+import com.dudu.helpdesk.services.exceptions.ObjectnotFoundException;
 
 @Service
 public class TecnicoService {
@@ -14,8 +15,8 @@ public class TecnicoService {
 	@Autowired
 	private TecnicoRepository repository;
 	
-	public Tecnico FindById(Integer Id) {
-		Optional<Tecnico> obj = repository.findById(Id);
-		return obj.orElse(null);  
+	public Tecnico findById(Integer id) {
+		Optional<Tecnico> obj = repository.findById(id);
+		return obj.orElseThrow(() -> new ObjectnotFoundException("Objeto não encontrado! Id: " + id));
 	}
 }
