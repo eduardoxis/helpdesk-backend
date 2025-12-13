@@ -7,6 +7,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import com.dudu.helpdesk.domain.Tecnico;
+import com.dudu.helpdesk.domain.dtos.TecnicoDTO;
 import com.dudu.helpdesk.repositories.TecnicoRepository;
 import com.dudu.helpdesk.services.exceptions.ObjectnotFoundException;
 
@@ -25,5 +26,12 @@ public class TecnicoService {
 		return repository.findAll();
 	}
 
+	public Tecnico create(TecnicoDTO objDTO) {
+		objDTO.setId(null);
+		Tecnico newObj = new Tecnico(objDTO);
+		return repository.save(newObj);
+	}
+
+	
 	
 }
