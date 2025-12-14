@@ -27,10 +27,10 @@ public class DBService {
 
 	public void instanciaDB() {
 
-		Tecnico tec1 = new Tecnico(null, "Carlos Eduardo", "71423666789", "carloseduardoveras45@gmail.com", "123");
+		Tecnico tec1 = new Tecnico(null, "Carlos Eduardo", "11144477735", "carloseduardoveras45@gmail.com", "123");
 		tec1.addPerfil(Perfil.ADMIN);
 
-		Cliente cli1 = new Cliente(null, "Rodrigo Antonio", "71423666787", "rodrigoantonio@gmail.com", "123");
+		Cliente cli1 = new Cliente(null, "Rodrigo Antonio", "39053344705", "rodrigoantonio@gmail.com", "123");
 		cli1.addPerfil(Perfil.CLIENTE);
 
 		Chamado c1 = new Chamado(null, Prioridade.MEDIA, Status.ANDAMENTO, "Chamado 01", "Primeiro Chamado", tec1,
